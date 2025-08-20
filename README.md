@@ -1,0 +1,2 @@
+# novabot
+discord bot
